@@ -42,7 +42,8 @@ Zabezpečení: WPA3 šifrování na Wi-Fi, firewall na routeru, pravidelné zál
  
 3. Blokové schéma síťového propojení:
 
- ![Popis](schema.png)
+ ![Popis](schéma.png)
+ 
 4. Výsledný ceník (Rodinný dům):
 
 1. Síťová infrastruktura a Wi-Fi
